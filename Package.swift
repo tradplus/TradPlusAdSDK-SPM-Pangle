@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.18.0")
+            .exact("15.19.0")
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage.git",
-            .exact("8.4.0-release.5")
+            .exact("8.4.0-release.7")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPPangleAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Pangle/releases/download/15.18.0/TPPangleAdapter-15.18.0.xcframework.zip",
-            checksum: "e9cb419a63e14800cec961626fbc23b1e0f586978c8a4ca2efe77f52f9ba89be"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Pangle/releases/download/15.19.0/TPPangleAdapter-15.19.0.xcframework.zip",
+            checksum: "d62bc9629b23a5211935a0efe79f263272b2336b588f57b0dfb3c8e4b1cb698f"
         ),
     ]
 )
