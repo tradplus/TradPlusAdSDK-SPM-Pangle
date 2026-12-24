@@ -5,7 +5,7 @@ import PackageDescription
 let package = Package(
     name: "TradPlusPangleAdapter",
     platforms: [
-        .iOS(.v12),
+        .iOS(.v13),
     ],
     products: [
         .library(
@@ -16,11 +16,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/tradplus/TradPlusAdSDK-SPM.git",
-            .exact("15.20.1")
+            .upToNextMinor(from: "15.21.0")
         ),
         .package(
             url: "https://github.com/bytedance/AdsGlobalPackage.git",
-            .exact("8.4.0-release.9")
+            .exact("8.5.0-release.5")
         ),
     ],
     targets: [
@@ -36,8 +36,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "TPPangleAdapter",
-            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Pangle/releases/download/15.20.1/TPPangleAdapter-15.20.1.xcframework.zip",
-            checksum: "0175d3381469be8026799ff58e7dcb83f097a898dfc42b574a98737a37a3a6ce"
+            url: "https://github.com/tradplus/TradPlusAdSDK-SPM-Pangle/releases/download/15.21.0/TPPangleAdapter-15.21.0.xcframework.zip",
+            checksum: "348b82a636e57d5e8f77cc66f23de8b3e5b4b681d0e547eb7a6c3e503d6c3f23"
         ),
     ]
 )
